@@ -40,11 +40,11 @@ Phù hợp trưng bày trong portfolio như một sản phẩm **thực tế**, 
 
 ### Đăng nhập
 
-![Màn hình đăng nhập — mockup minh họa](./screenshots/01-dang-nhap-mock.png)
+![Màn hình đăng nhập — mockup minh họa](01-dang-nhap-mock.png)
 
 ### Bán hàng (luồng chính)
 
-![Giao diện Bán hàng DMS → AMIS — mockup minh họa](./screenshots/02-ban-hang-mock.png)
+![Giao diện Bán hàng DMS → AMIS — mockup minh họa](02-ban-hang-mock.png)
 
 
 ---
