@@ -79,8 +79,7 @@ Phù hợp trưng bày trong portfolio như một sản phẩm **thực tế**, 
 
 ## Liên hệ & portfolio
 
-- **Đan Trần / liên hệ:** *(điền email, LinkedIn, GitHub…)*  
-- **Repository / demo:** *(nếu public)*  
+- **Đan Trần**
 
 ---
 
