@@ -1,4 +1,4 @@
-# DMS → AMIS Converter
+# DAMIS Converter
 
 **Công cụ chuyển đổi dữ liệu bán hàng / nhập hàng từ DMS sang định dạng nhập AMIS Kế toán**
 
